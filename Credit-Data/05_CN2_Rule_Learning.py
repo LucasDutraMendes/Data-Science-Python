@@ -27,7 +27,8 @@ base.domain
 # Split the dataset into training and testing sets
 base_split = Orange.evaluation.testing.sample(
     base,
-    n=0.25)
+    n=0.25,
+    random_state=0)
 
 # Separate the training and testing datasets
 base_test = base_split[0]

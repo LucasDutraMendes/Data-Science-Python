@@ -17,7 +17,8 @@ from sklearn.metrics import accuracy_score          # Classification accuracy
 from sklearn.metrics import confusion_matrix        # Confusion matrix
 from sklearn.metrics import classification_report   # Classification performance metrics
 
-from yellowbrick.classifier import ConfusionMatrix  # Confusion matrix visualization
+from sklearn.metrics import ConfusionMatrixDisplay, balanced_accuracy_score
+import matplotlib.pyplot as plt
 
 PROJECT_DIR = Path(__file__).resolve().parent
 
@@ -82,17 +83,10 @@ print(
         y_credit_teste,
         prediction))
 
-# Display the Yellowbrick confusion matrix
-cm = ConfusionMatrix(
-    random_forest)
-
-cm.fit(
-    x_credit_treinamento,
-    y_credit_treinamento)
-
-cm.score(
-    x_credit_teste,
-    y_credit_teste)
+# Display the held-out confusion matrix
+ConfusionMatrixDisplay.from_predictions(y_credit_teste, prediction)
+plt.show()
+print("Balanced accuracy:", balanced_accuracy_score(y_credit_teste, prediction))
 
 # In[ ]: Historical conclusion (before preprocessing correction)
 # Re-run the model for updated metrics; the original comments below are historical.

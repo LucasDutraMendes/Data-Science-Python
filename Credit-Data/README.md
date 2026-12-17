@@ -1,6 +1,6 @@
 # Credit Data Dataset - Classification Models
 
-**Status:** Implemented — evaluation refresh pending
+**Status:** Executed and re-evaluated — December 2026
 
 This project explores the **Credit Data** dataset using different machine learning classification models in **Python** to predict credit default based on customer characteristics and loan information.
 
@@ -93,41 +93,26 @@ Credit-Data/
 └── README.md
 ```
 
-## Historical model evaluation (before preprocessing correction)
+## Reproduced test-set evaluation
 
-The models were evaluated using test data.
+Preprocessing fitted imputation, encoding and scaling on training data only, where applicable. The three classifiers use the same seeded split (1,500 training rows and 500 held-out test rows). Balanced accuracy is the mean recall across classes.
 
-| Model | Accuracy |
-|---|---:|
-| Gaussian Naive Bayes | 93.8% |
-| Decision Tree | 98.2% |
-| Random Forest | 98.4% |
-| CN2 | 97.4% |
+| Model | Accuracy | Balanced accuracy |
+|---|---:|---:|
+| Gaussian Naive Bayes | 92.40% | 78.53% |
+| Decision Tree | 97.20% | 91.90% |
+| Random Forest | 98.00% | 94.13% |
 
-Random Forest achieved the highest accuracy among the evaluated models, followed closely by Decision Tree and CN2.
+![Model comparison on the held-out test set](results.svg)
 
----
+CN2 achieved 97.8% accuracy using its own prepared dataset and independently seeded split. It is excluded from the like-for-like chart.
 
-## Historical conclusion
-
-The analysis showed that customer age, income, and loan information can be used to classify credit default outcomes with high accuracy.
-
-The different classification approaches achieved strong results, with **Random Forest reaching 98.4% accuracy**, followed by **Decision Tree at 98.2%**, **CN2 at 97.4%**, and **Gaussian Naive Bayes at 93.8%**.
-
-Overall, the project demonstrates how different machine learning approaches can be applied to credit classification problems and compared to identify effective solutions for predicting default risk.
-
----
-
-## Author
-
-**Lucas Dutra Mendes**
-
-
-## Reproducibility note
-
-The preprocessing now splits the raw rows before fitting imputation, encoding or scaling. Historical metrics have not been recomputed; rerun preprocessing and models in order. The CN2 model, when present, uses a separate prepared dataset and split, so its result should not be compared as if evaluated on identical rows.
-
+Random Forest achieved the highest accuracy and balanced accuracy of the three comparable models. These single-split educational results do not establish operational validity or fairness.
 
 ## Run locally
 
-Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_credit_data.csv`, `00_credit_data_regras.csv`.
+Install the pinned direct dependencies from the repository root, then run the numbered scripts in order, or execute `python scripts/run_all.py Credit-Data`. See [dataset provenance](../DATASETS.md) and [validation summary](../docs/validation.md).
+
+## Author
+
+Lucas Dutra Mendes

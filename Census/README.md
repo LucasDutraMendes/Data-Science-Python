@@ -1,6 +1,6 @@
 # Census Dataset - Classification Models
 
-**Status:** Implemented — evaluation refresh pending
+**Status:** Executed and re-evaluated — December 2026
 
 This project explores the **Census** dataset using different machine learning classification models in **Python** to predict income categories based on demographic and socioeconomic characteristics.
 
@@ -90,13 +90,26 @@ Census/
 │   └── Conclusion
 │
 └── README.md
+```
 
+## Reproduced test-set evaluation
 
-## Reproducibility note
+Preprocessing fitted imputation, encoding and scaling on training data only, where applicable. The three classifiers use the same seeded split (27,676 training rows and 4,885 held-out test rows). Balanced accuracy is the mean recall across classes.
 
-The preprocessing now splits the raw rows before fitting imputation, encoding or scaling. Historical metrics have not been recomputed; rerun preprocessing and models in order. The CN2 model, when present, uses a separate prepared dataset and split, so its result should not be compared as if evaluated on identical rows.
+| Model | Accuracy | Balanced accuracy |
+|---|---:|---:|
+| Gaussian Naive Bayes | 55.37% | 69.33% |
+| Decision Tree | 81.27% | 74.60% |
+| Random Forest | 85.85% | 77.97% |
 
+![Model comparison on the held-out test set](results.svg)
+
+Random Forest achieved the highest accuracy and balanced accuracy of the three comparable models. These single-split educational results do not establish operational validity or fairness.
 
 ## Run locally
 
-Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_census.csv`, `00_census_regras.csv`.
+Install the pinned direct dependencies from the repository root, then run the numbered scripts in order, or execute `python scripts/run_all.py Census`. See [dataset provenance](../DATASETS.md) and [validation summary](../docs/validation.md).
+
+## Author
+
+Lucas Dutra Mendes

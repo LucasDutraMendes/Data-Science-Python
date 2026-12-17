@@ -34,11 +34,13 @@ python -m compileall -q Advertising Auto-MPG Cardiovascular-Disease Census Credi
 python -m unittest discover -s tests -v
 ```
 
-The tests check syntax and leakage-safe preprocessing with synthetic data; they are not full statistical model validation. The dependency list is not a verified lockfile. Some projects contain historical in-sample or test metrics, not newly reproduced benchmarks.
+The unit tests check leakage-safe preprocessing. All 14 numbered scripts also executed successfully in December 2026; see [validation and reproduced results](docs/validation.md). Direct dependency versions are pinned to the tested environment, not a full transitive lockfile.
+
+Run the complete noninteractive smoke test with `python scripts/run_all.py`.
 
 ## Data and responsible use
 
-The included CSVs are educational datasets. Data provenance and redistribution terms must be checked before reuse elsewhere. The models are not suitable for operational decisions involving health, credit or personal characteristics without independent validation and fairness analysis.
+The included CSVs are educational datasets. See [dataset provenance and license status](DATASETS.md) before reuse. The models are not suitable for operational decisions involving health, credit or personal characteristics without independent validation and fairness analysis.
 
 ## Author
 
