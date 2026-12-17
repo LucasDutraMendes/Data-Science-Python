@@ -9,6 +9,7 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]: Import Required Packages
 
+from pathlib import Path
 import pickle                                        # Data loading
 
 from sklearn.ensemble import RandomForestClassifier  # Random Forest classifier
@@ -18,10 +19,12 @@ from sklearn.metrics import classification_report   # Classification performance
 
 from yellowbrick.classifier import ConfusionMatrix  # Confusion matrix visualization
 
+PROJECT_DIR = Path(__file__).resolve().parent
+
 # In[ ]: Load the Preprocessed Dataset
 
 # Load the preprocessed Credit Data dataset
-with open("credit.pkl", mode="rb") as f:
+with open(PROJECT_DIR / "credit.pkl", mode="rb") as f:
 
     (
         x_credit_treinamento,
@@ -91,7 +94,8 @@ cm.score(
     x_credit_teste,
     y_credit_teste)
 
-# In[ ]: Conclusion
+# In[ ]: Historical conclusion (before preprocessing correction)
+# Re-run the model for updated metrics; the original comments below are historical.
 
 # The Random Forest model was trained using the preprocessed
 # Credit Data dataset and evaluated on the test set.

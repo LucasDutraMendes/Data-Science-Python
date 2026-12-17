@@ -59,7 +59,7 @@ Advertising/
 │   ├── Breusch-Pagan
 │   └── Conclusion
 │
-├── 02_BoxCox_Model_Comparison.py
+├── 02_OLS_BoxCox_Model.py
 │   ├── Box-Cox Transformation (Dependent Variable)
 │   ├── Box-Cox Transformation (Independent Variables)
 │   ├── Yeo-Johnson Transformation
@@ -91,3 +91,8 @@ Overall, the project demonstrates how regression analysis can be used to
 identify the advertising channels most relevant to Sales while also
 highlighting the importance of evaluating model assumptions before drawing
 conclusions from statistical results.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_Advertising.csv`.

@@ -9,6 +9,7 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]: Import Required Packages
 
+from pathlib import Path
 import pandas as pd                     # Data manipulation
 import seaborn as sns                   # Statistical data visualization
 import matplotlib.pyplot as plt         # Data visualization
@@ -22,9 +23,11 @@ from statsmodels.stats.stattools import durbin_watson # Durbin_Watson test
 from statsmodels.stats.outliers_influence import variance_inflation_factor #VIF
 from statsmodels.stats.diagnostic import het_breuschpagan # Breusch-Pagan test
 
+PROJECT_DIR = Path(__file__).resolve().parent
+
 # In[ ]: Load the Dataset
 
-df_auto_mpg = pd.read_csv("auto-mpg.csv")
+df_auto_mpg = pd.read_csv(PROJECT_DIR / "00_Auto-MPG.csv")
 df_auto_mpg
 
 df_auto_mpg.describe()

@@ -9,13 +9,15 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]: Import Required Packages
 
+from pathlib import Path
 import Orange  # Data mining, rule learning, and evaluation
+
+PROJECT_DIR = Path(__file__).resolve().parent
 
 # In[ ]: Load the Dataset
 
 # Load the Credit Data dataset prepared for rule learning
-base = Orange.data.Table(
-    "credit_data_regras.csv")
+base = Orange.data.Table(str(PROJECT_DIR / "00_credit_data_regras.csv"))
 
 # Display the dataset domain
 base.domain

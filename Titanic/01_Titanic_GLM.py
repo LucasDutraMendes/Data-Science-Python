@@ -21,9 +21,11 @@ from statsmodels.stats.outliers_influence import variance_inflation_factor
 
 from sklearn.metrics import roc_curve, confusion_matrix, roc_auc_score
 
+PROJECT_DIR = Path(__file__).resolve().parent
+
 # In[ ]: Load the Dataset
     
-df_titanic = pd.read_csv("titanic.csv")
+df_titanic = pd.read_csv(PROJECT_DIR / "00_Titanic.csv")
 df_titanic
 
 df_titanic.describe()

@@ -14,6 +14,14 @@ The required packages and baseline models were loaded
 in Script 01_OLS_Baseline_Model.py.
 """
 
+# Load the baseline in the same namespace when run independently.
+from pathlib import Path
+from runpy import run_path
+
+if "df_advertising" not in globals():
+    baseline_namespace = run_path(str(Path(__file__).resolve().parent / "01_OLS_Baseline_Model.py"))
+    globals().update({k: v for k, v in baseline_namespace.items() if not k.startswith("__")})
+
 # In[ ]: Box-Cox Transformation - Dependent Variable
 
 from scipy.stats import boxcox

@@ -50,10 +50,10 @@ The **Auto MPG** dataset contains technical and historical characteristics of ve
 ```text
 Auto-MPG/
 │
-├── auto-mpg.csv
+├── 00_Auto-MPG.csv
 ├── README.md
 │
-├── 01_OLS_Baseline_Model.py
+└── 01_OLS_Baseline_Model.py
 │   ├── Data Cleaning
 │   ├── Missing Value Treatment
 │   ├── Correlation Matrix
@@ -68,5 +68,11 @@ Auto-MPG/
 │   ├── Individual Prediction
 │   └── Conclusion
 │
-└── 02_BoxCox_Model_Comparison.py
-    ├── ######## NOT FINISHED YET ###########
+```
+
+Box-Cox comparison is planned; the script is not yet published.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_Auto-MPG.csv`.

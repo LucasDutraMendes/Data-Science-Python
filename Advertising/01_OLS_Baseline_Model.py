@@ -9,6 +9,7 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]: Import Required Packages
 
+from pathlib import Path
 import pandas as pd                     # Data manipulation
 import seaborn as sns                   # Statistical data visualization
 import matplotlib.pyplot as plt         # Data visualization
@@ -25,10 +26,12 @@ from statsmodels.stats.stattools import durbin_watson              # Durbin-Wats
 from statsmodels.stats.outliers_influence import variance_inflation_factor  # Variance Inflation Factor (VIF)
 from statsmodels.stats.diagnostic import het_breuschpagan          # Breusch-Pagan heteroscedasticity test
 
+PROJECT_DIR = Path(__file__).resolve().parent
+
 # In[ ]: Load the Dataset
 
 # Load the Advertising dataset
-df_advertising = pd.read_csv("Advertising.csv")
+df_advertising = pd.read_csv(PROJECT_DIR / "00_Advertising.csv")
  
 # Display the dataset
 df_advertising
