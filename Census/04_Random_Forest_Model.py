@@ -14,7 +14,8 @@ import pickle                                       # Data loading
 from sklearn.ensemble import RandomForestClassifier # Random Forest classifier
 from sklearn.metrics import accuracy_score         # Classification accuracy
 from sklearn.metrics import classification_report  # Classification performance metrics
-from yellowbrick.classifier import ConfusionMatrix # Confusion matrix visualization
+from sklearn.metrics import ConfusionMatrixDisplay, balanced_accuracy_score
+import matplotlib.pyplot as plt
 
 PROJECT_DIR = Path(__file__).resolve().parent
 
@@ -67,16 +68,9 @@ accuracy = accuracy_score(
 print("Accuracy:", accuracy)
 
 # Display the confusion matrix
-cm = ConfusionMatrix(
-    random_forest)
-
-cm.fit(
-    x_census_treinamento,
-    y_census_treinamento)
-
-cm.score(
-    x_census_teste,
-    y_census_teste)
+ConfusionMatrixDisplay.from_predictions(y_census_teste, prediction)
+plt.show()
+print("Balanced accuracy:", balanced_accuracy_score(y_census_teste, prediction))
 
 # Display the classification report
 print(

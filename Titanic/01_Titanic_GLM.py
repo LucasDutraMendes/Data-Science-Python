@@ -9,6 +9,8 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]:
 
+from pathlib import Path
+
 import pandas as pd                         # Data manipulation
 import matplotlib.pyplot as plt             # Data visualization
 import statsmodels.api as sm                # Statistical modeling
