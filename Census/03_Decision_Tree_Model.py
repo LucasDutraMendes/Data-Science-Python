@@ -9,16 +9,19 @@ Author  : Lucas Dutra Mendes
 
 # In[ ]: Import Required Packages
 
+from pathlib import Path
 import pickle                                      # Data loading
 from sklearn.tree import DecisionTreeClassifier   # Decision Tree classifier
 from sklearn.metrics import accuracy_score        # Classification accuracy
 from sklearn.metrics import classification_report # Classification performance metrics
 from yellowbrick.classifier import ConfusionMatrix # Confusion matrix visualization
 
+PROJECT_DIR = Path(__file__).resolve().parent
+
 # In[ ]: Load the Preprocessed Dataset
 
 # Load the preprocessed Census dataset
-with open("census.pkl", mode="rb") as f:
+with open(PROJECT_DIR / "census.pkl", mode="rb") as f:
 
     (
         x_census_treinamento,
@@ -80,7 +83,8 @@ print(
         y_census_teste,
         prediction))
 
-# In[ ]: Conclusion
+# In[ ]: Historical conclusion (before preprocessing correction)
+# Re-run the model for updated metrics; the original comments below are historical.
 
 # The Decision Tree model was trained using the preprocessed
 # Census dataset and evaluated on the test set.

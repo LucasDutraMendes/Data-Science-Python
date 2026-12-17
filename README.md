@@ -1,206 +1,45 @@
 # Data Science with Python
 
-## Overview
+Applied statistical modeling and machine learning projects in Python, including exploratory analysis, model diagnostics and reproducible preprocessing.
 
-Welcome to my **Data Science with Python** portfolio.
+## Projects
 
-This repository contains a collection of end-to-end Data Science projects developed in **Python**, covering data analysis, statistical modeling, machine learning, data visualization, and reproducible analytical workflows.
+| Project | Focus |
+|---|---|
+| [Advertising](Advertising/) | OLS and transformations |
+| [Auto-MPG](Auto-MPG/) | OLS regression; transformations planned |
+| [Cardiovascular-Disease](Cardiovascular-Disease/) | Multinomial logistic regression |
+| [Titanic](Titanic/) | Binary GLM, ROC and model diagnostics |
+| [Census](Census/) | Naive Bayes, decision tree and random forest |
+| [Credit-Data](Credit-Data/) | Naive Bayes, decision tree, random forest and CN2 |
 
-The primary purpose of this repository is to demonstrate my ability to transform raw data into meaningful insights by applying statistical and machine learning techniques, evaluating model assumptions and performance, and developing well-structured and reproducible analytical solutions.
+## Setup
 
-As this portfolio grows, new projects will explore different machine learning algorithms, statistical techniques, and analytical methodologies while maintaining the same emphasis on reproducibility, documentation, and analytical reasoning.
+Use Python 3.12 and create a virtual environment:
 
----
-
-## Repository Structure
-
-```text
-Data-Science-Python/
-│
-Advertising/
-├── 01_OLS_Baseline_Model.py
-│   ├── Exploratory Data Analysis (EDA)
-│   ├── Descriptive Statistics
-│   ├── 3D Scatter Plot
-│   ├── Correlation Matrix
-│   ├── Pairplot
-│   ├── Pearson Correlation
-│   ├── Multiple Linear Regression (OLS)
-│   ├── Confidence Intervals
-│   ├── Stepwise Variable Selection
-│   ├── Shapiro-Wilk
-│   ├── Shapiro-Francia
-│   ├── Durbin-Watson
-│   ├── Variance Inflation Factor (VIF)
-│   ├── Breusch-Pagan
-│   └── Conclusion
-│
-├── 02_BoxCox_Model_Comparison.py
-│   ├── Box-Cox Transformation (Dependent Variable)
-│   ├── Box-Cox Transformation (Independent Variables)
-│   ├── Yeo-Johnson Transformation
-│   ├── Full Transformation
-│   ├── OLS Model Comparison
-│   ├── Stepwise Variable Selection
-│   ├── Shapiro-Wilk
-│   ├── Shapiro-Francia
-│   ├── Durbin-Watson
-│   ├── Variance Inflation Factor (VIF)
-│   ├── Breusch-Pagan
-│   └── Conclusion
-│
-└── README.md
-│
-├── Auto-MPG/
-│   ├── 01_OLS_Baseline_Model.py
-│   │   ├── Data Cleaning
-│   │   ├── Missing Value Treatment
-│   │   ├── Pearson Correlation
-│   │   ├── Categorical Variable Encoding
-│   │   ├── Multiple Linear Regression (OLS)
-│   │   ├── Confidence Intervals
-│   │   ├── Stepwise Variable Selection
-│   │   ├── Shapiro-Francia
-│   │   ├── Durbin-Watson
-│   │   ├── Variance Inflation Factor (VIF)
-│   │   ├── Breusch-Pagan
-│   │   └── Individual Prediction
-│   │
-│   ├── 02_BoxCox_Model_Comparison.py
-│   │   ├── ######## NOT FINISHED YET ###########
-│   │
-│   └── README.md
-│
-├── Cardiovascular-Disease/
-│   ├── 01_GLM_Cardiovascular_Disease.py
-│   │   ├── Data Cleaning
-│   │   ├── Missing Value Treatment
-│   │   ├── Categorical Variable Encoding
-│   │   ├── Multinomial Logistic Regression
-│   │   ├── Likelihood Ratio Test
-│   │   ├── Feature Significance Analysis
-│   │   ├── Odds Ratios
-│   │   ├── Variance Inflation Factor (VIF)
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Sensitivity
-│   │   ├── Specificity
-│   │   ├── Class Distribution
-│   │   ├── Individual Prediction
-│   │   ├── Variable Interpretation
-│   │   └── Conclusion
-│   │
-│   └── README.md
-│
-├── Titanic/
-│   ├── 01_GLM_Baseline_Model.py
-│   │   ├── Data Cleaning
-│   │   ├── Logistic Regression
-│   │   ├── Categorical Variable Encoding
-│   │   ├── Stepwise Variable Selection
-│   │   ├── Likelihood Ratio Test
-│   │   ├── Variance Inflation Factor (VIF)
-│   │   ├── Cook's Distance
-│   │   ├── ROC Curve
-│   │   ├── AUC
-│   │   ├── Gini Coefficient
-│   │   ├── Confusion Matrix
-│   │   ├── Sensitivity
-│   │   ├── Specificity
-│   │   └── Classification Threshold
-│   │
-│   └── README.md
-│
-├── Census/
-│   ├── 01_Data_Preprocessing.py
-│   │   ├── Dataset Loading
-│   │   ├── Exploratory Data Analysis (EDA)
-│   │   ├── Missing Value Check
-│   │   ├── Class Distribution Analysis
-│   │   ├── Data Visualization
-│   │   ├── Label Encoding
-│   │   ├── One-Hot Encoding
-│   │   ├── Feature Standardization
-│   │   ├── Train/Test Split
-│   │   └── Data Serialization
-│   │
-│   ├── 02_Naive_Bayes_Model.py
-│   │   ├── Data Loading
-│   │   ├── Gaussian Naive Bayes
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   ├── 03_Decision_Tree_Model.py
-│   │   ├── Data Loading
-│   │   ├── Decision Tree
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   ├── 04_Random_Forest_Model.py
-│   │   ├── Data Loading
-│   │   ├── Random Forest
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   └── README.md
-│
-├── Census/
-│   ├── 01_Data_Preprocessing.py
-│   │   ├── Dataset Loading
-│   │   ├── Exploratory Data Analysis (EDA)
-│   │   ├── Missing Value Check
-│   │   ├── Class Distribution Analysis
-│   │   ├── Data Visualization
-│   │   ├── Label Encoding
-│   │   ├── One-Hot Encoding
-│   │   ├── Feature Standardization
-│   │   ├── Train/Test Split
-│   │   └── Data Serialization
-│   │
-│   ├── 02_Naive_Bayes_Model.py
-│   │   ├── Data Loading
-│   │   ├── Gaussian Naive Bayes
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   ├── 03_Decision_Tree_Model.py
-│   │   ├── Data Loading
-│   │   ├── Decision Tree
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   ├── 04_Random_Forest_Model.py
-│   │   ├── Data Loading
-│   │   ├── Random Forest
-│   │   ├── Model Evaluation
-│   │   ├── Confusion Matrix
-│   │   ├── Classification Report
-│   │   └── Conclusion
-│   │
-│   └── README.md
-
+```bash
+python -m venv .venv
+# Linux/macOS
+source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
----
+Run scripts from the repository root using their actual paths (for example, `python Census/01_Data_Preprocessing.py`). Run numbered scripts in order. Census and Credit-Data preprocessing writes local pickle files required by the subsequent models; never load untrusted pickle artifacts. Advertising's second script loads the baseline if needed. The remaining projects contain interactive exploratory plots.
 
-## Purpose
+## Automated checks
 
-This repository represents my continuous learning journey in **Python**, **Machine Learning**, **Statistics**, and **Data Science**.
+```bash
+python -m compileall -q Advertising Auto-MPG Cardiovascular-Disease Census Credit-Data Titanic tests
+python -m unittest discover -s tests -v
+```
 
-Its purpose is to demonstrate not only technical proficiency with the Python programming language, but also the ability to apply statistical thinking, machine learning methodologies, and analytical reasoning to solve real-world problems following professional software development and reproducible research practices.
+The tests check syntax and leakage-safe preprocessing with synthetic data; they are not full statistical model validation. The dependency list is not a verified lockfile. Some projects contain historical in-sample or test metrics, not newly reproduced benchmarks.
 
----
+## Data and responsible use
+
+The included CSVs are educational datasets. Data provenance and redistribution terms must be checked before reuse elsewhere. The models are not suitable for operational decisions involving health, credit or personal characteristics without independent validation and fairness analysis.
 
 ## Author
 
-**Lucas Dutra Mendes**
+Lucas Dutra Mendes

@@ -1,6 +1,6 @@
 # Credit Data Dataset - Classification Models
 
-**Status:** ✅ Completed
+**Status:** Implemented — evaluation refresh pending
 
 This project explores the **Credit Data** dataset using different machine learning classification models in **Python** to predict credit default based on customer characteristics and loan information.
 
@@ -51,8 +51,8 @@ Credit-Data/
 │   ├── Missing Value Treatment
 │   ├── Class Distribution Analysis
 │   ├── Feature Selection
-│   ├── Feature Standardization
 │   ├── Train/Test Split
+│   ├── Training-only preprocessing
 │   ├── Data Visualization
 │   └── Data Serialization
 │
@@ -93,7 +93,7 @@ Credit-Data/
 └── README.md
 ```
 
-## Model Evaluation
+## Historical model evaluation (before preprocessing correction)
 
 The models were evaluated using test data.
 
@@ -108,7 +108,7 @@ Random Forest achieved the highest accuracy among the evaluated models, followed
 
 ---
 
-## Conclusion
+## Historical conclusion
 
 The analysis showed that customer age, income, and loan information can be used to classify credit default outcomes with high accuracy.
 
@@ -121,3 +121,13 @@ Overall, the project demonstrates how different machine learning approaches can 
 ## Author
 
 **Lucas Dutra Mendes**
+
+
+## Reproducibility note
+
+The preprocessing now splits the raw rows before fitting imputation, encoding or scaling. Historical metrics have not been recomputed; rerun preprocessing and models in order. The CN2 model, when present, uses a separate prepared dataset and split, so its result should not be compared as if evaluated on identical rows.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_credit_data.csv`, `00_credit_data_regras.csv`.

@@ -1,6 +1,6 @@
 # Census Dataset - Classification Models
 
-**Status:** ✅ Completed
+**Status:** Implemented — evaluation refresh pending
 
 This project explores the **Census** dataset using different machine learning classification models in **Python** to predict income categories based on demographic and socioeconomic characteristics.
 
@@ -60,10 +60,9 @@ Census/
 │   ├── Missing Value Check
 │   ├── Class Distribution Analysis
 │   ├── Data Visualization
-│   ├── Label Encoding
 │   ├── One-Hot Encoding
-│   ├── Feature Standardization
 │   ├── Train/Test Split
+│   ├── Training-only preprocessing
 │   └── Data Serialization
 │
 ├── 02_Naive_Bayes_Model.py
@@ -91,3 +90,13 @@ Census/
 │   └── Conclusion
 │
 └── README.md
+
+
+## Reproducibility note
+
+The preprocessing now splits the raw rows before fitting imputation, encoding or scaling. Historical metrics have not been recomputed; rerun preprocessing and models in order. The CN2 model, when present, uses a separate prepared dataset and split, so its result should not be compared as if evaluated on identical rows.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_census.csv`, `00_census_regras.csv`.

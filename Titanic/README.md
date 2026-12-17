@@ -48,7 +48,7 @@ The **Titanic** dataset contains information about **891 passengers** and 12 var
 ```text
 Titanic/
 │
-├── 01_GLM_Baseline_Model.py
+├── 01_Titanic_GLM.py
 │   ├── Data Cleaning
 │   ├── Missing Value Treatment
 │   ├── Categorical Variable Encoding
@@ -161,3 +161,11 @@ turn passenger data into meaningful insights.
 ## Author
 
 Lucas Dutra Mendes
+
+
+The documented metrics are historical exploratory results; distinguish in-sample metrics from held-out performance. They are not evidence of external validation.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_Titanic.csv`.

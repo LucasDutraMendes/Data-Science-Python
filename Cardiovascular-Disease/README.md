@@ -56,7 +56,7 @@ The **HIGH** risk level is used as the reference category in the multinomial log
 ```text
 Cardiovascular-Disease/
 │
-├── 01_GLM_Baseline_Model.py
+├── 01_Titanic_GLM.py
 │   ├── Data Cleaning
 │   ├── Missing Value Treatment
 │   ├── Categorical Variable Encoding
@@ -79,3 +79,11 @@ Cardiovascular-Disease/
 
 ## Conclusion
 
+
+
+The documented metrics are historical exploratory results; distinguish in-sample metrics from held-out performance. They are not evidence of external validation.
+
+
+## Run locally
+
+Install the dependencies in the root README, then run the numbered scripts in order. Dataset paths are relative to the script; the published CSV files are `00_Cardiovascular_Disease.csv`.

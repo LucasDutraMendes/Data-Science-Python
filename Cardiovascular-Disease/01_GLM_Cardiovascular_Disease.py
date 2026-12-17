@@ -17,7 +17,9 @@ from scipy.stats import chi2  # Chi-square distribution and related statistical 
 
 # In[ ]:
 
-df_cardio_disease = pd.read_csv("Cardiovascular_Disease.csv")
+PROJECT_DIR = Path(__file__).resolve().parent
+
+df_cardio_disease = pd.read_csv(PROJECT_DIR / "00_Cardiovascular_Disease.csv")
 df_cardio_disease.describe()
 df_cardio_disease.info()
 
